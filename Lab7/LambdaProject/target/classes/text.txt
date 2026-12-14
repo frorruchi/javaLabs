@@ -1,0 +1,3 @@
+Java is a programming language.
+Java supports lambda expressions.
+Lambda expressions make Java code shorter.
